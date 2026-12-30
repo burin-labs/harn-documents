@@ -98,3 +98,7 @@ Read [`CONTRIBUTING.md`](CONTRIBUTING.md) first. It explains what belongs in
 this package rather than in Harn, how to verify a change, and what the export
 surface commits you to once a version ships.
 
+## License
+
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
+[MIT license](LICENSE-MIT), at your option.
